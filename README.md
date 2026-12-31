@@ -1,19 +1,17 @@
-# CampusFlow · 校园学生信息管理系统
+# CampusFlow · Student Information System
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-3.1%2B-000000?logo=flask&logoColor=white)
-![License](https://img.shields.io/badge/license-not--specified-lightgrey)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB) ![Flask](https://img.shields.io/badge/Flask-3.1%2B-24292F)
 
-一个面向程序设计课程大作业的学生信息管理系统。项目同时提供 Flask 本地接口版和无需服务器的 GitHub Pages 静态演示版，覆盖学生档案的增删改查、搜索筛选、统计、CSV 导入导出和命令行菜单。
+Manage student records, filter a class list and exchange data through CSV files. Try the browser demo with sample records or run the Flask application locally.
 
-> 在线演示 / Live demo：[CampusFlow GitHub Pages](https://kanfanle233.github.io/campus-student-management-system/)
+**[Open the demo](https://kanfanle233.github.io/campus-student-management-system/)** · [Local setup](#run-locally) · [API guide](docs/API.md) · [English](#english) · [中文](#中文)
 
-> **Project nickname / 项目昵称：蹦迪项目**  
-> The repository name uses the functional product name `campus-student-management-system`, while the course project can still be referred to as “蹦迪项目”.
+![CampusFlow dashboard](docs/assets/screenshots/dashboard.png)
 
-[中文](#中文) · [English](#english) · [项目截图](#项目截图--screenshots) · [快速开始](#快速开始--quick-start)
-
----
+| Mode | Where records are stored | Use it for |
+| --- | --- | --- |
+| Browser demo | Browser storage | Exploring the interface with sample data |
+| Local application | Local JSON files | Testing file imports and the Flask API |
 
 ## 中文
 
@@ -42,19 +40,18 @@ CampusFlow 将课程要求的函数式数据处理与一个可操作的管理界
 
 截图来自 `docs/` 静态演示版，使用内置样例数据，便于在 GitHub 页面直接展示界面。
 
-![CampusFlow dashboard / 仪表盘](/docs/assets/screenshots/dashboard.png)
 
-![CampusFlow student records / 学生档案](/docs/assets/screenshots/students.png)
+![CampusFlow student records / 学生档案](docs/assets/screenshots/students.png)
 
-![CampusFlow data center / 数据中心](/docs/assets/screenshots/data-center.png)
+![CampusFlow data center / 数据中心](docs/assets/screenshots/data-center.png)
 
 ### 流程图 · Workflow
 
-![System workflow / 系统业务流程图](/docs/assets/flowchart.svg)
+![System workflow / 系统业务流程图](docs/assets/flowchart.svg)
 
 ### 架构图 · Architecture
 
-![System architecture / 系统架构图](/docs/assets/architecture.svg)
+![System architecture / 系统架构图](docs/assets/architecture.svg)
 
 详细说明见：
 
@@ -238,12 +235,11 @@ python scripts/build_pages.py --check
 - [Architecture](docs/ARCHITECTURE.md)
 - [API Reference](docs/API.md)
 - [User Guide](docs/USER_GUIDE.md)
-- [Workflow diagram](docs/flowchart.svg)
-- [Architecture diagram](docs/architecture.svg)
+- [Workflow diagram](docs/assets/flowchart.svg)
+- [Architecture diagram](docs/assets/architecture.svg)
 
 ### Repository
 
-The planned public repository is [`kanfanle233/campus-student-management-system`](https://github.com/kanfanle233/campus-student-management-system).
 
 ## Project status
 
